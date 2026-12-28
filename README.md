@@ -67,15 +67,14 @@ Both applications use port `8080` by default. Run them separately unless you con
 
 ## Setup & Workflow Handbooks
 
-If you need any help setting up, running, or pushing a project in this repository, go to the [`docs/`](docs/) folder and select the PDF handbook for the IDE you want to use:
+If you need any help setting up, running, or pushing a project in this repository, go to the [`doc/`](doc/) folder and select the PDF handbook for the IDE you want to use:
 
-- **Common instructions (all IDEs) & IntelliJ IDEA:** [Spring_Boot_Project_Workflow_Handbook_Clean.pdf](docs/Spring_Boot_Project_Workflow_Handbook_Clean.pdf)
-- **VS Code:** [Spring_Boot_Project_Workflow_Handbook_VSCode.pdf](docs/Spring_Boot_Project_Workflow_Handbook_VSCode.pdf)
-- **Apache NetBeans:** [Spring_Boot_Project_Workflow_Handbook_NetBeans.pdf](docs/Spring_Boot_Project_Workflow_Handbook_NetBeans.pdf)
-- **Eclipse / Spring Tool Suite 4 (STS):** [Spring_Boot_Project_Workflow_Handbook_Eclipse_STS.pdf](docs/Spring_Boot_Project_Workflow_Handbook_Eclipse_STS.pdf)
+- **Common instructions (all IDEs) & IntelliJ IDEA:** [Spring_Boot_Project_Workflow_Handbook_IntelliJ.pdf](doc/Spring_Boot_Project_Workflow_Handbook_IntelliJ.pdf)
+- **VS Code:** [Spring_Boot_Project_Workflow_Handbook_VSCode.pdf](doc/Spring_Boot_Project_Workflow_Handbook_VSCode.pdf)
+- **Apache NetBeans:** [Spring_Boot_Project_Workflow_Handbook_NetBeans.pdf](doc/Spring_Boot_Project_Workflow_Handbook_NetBeans.pdf)
+- **Eclipse / Spring Tool Suite 4 (STS):** [Spring_Boot_Project_Workflow_Handbook_Eclipse_STS.pdf](doc/Spring_Boot_Project_Workflow_Handbook_Eclipse_STS.pdf)
 
 > **Note:** For common instructions (project creation, folder structure, Maven commands, Git workflow, and troubleshooting), follow the **IntelliJ IDEA** handbook.
-
 ## Purpose
 
 These projects are part of my journey to strengthen Java, Spring Boot, REST API development, and backend engineering skills.
