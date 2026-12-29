@@ -7,8 +7,14 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class StudentController {
 
+    private final StudentService studentService;
+
+    public StudentController(StudentService studentService){
+         this.studentService=studentService;
+    }
+
     @GetMapping("/student/{id}")
     public String getStudentById(@PathVariable long id){
-        return "Student Id: " +id;
+      return studentService.getStudentById(id);
     }
 }
