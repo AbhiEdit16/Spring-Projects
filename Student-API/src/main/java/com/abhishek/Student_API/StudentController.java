@@ -14,7 +14,7 @@ public class StudentController {
     }
 
     @GetMapping("/student/{id}")
-    public String getStudentById(@PathVariable long id){
+    public StudentEntity getStudentById(@PathVariable long id){
       return studentService.getStudentById(id);
     }
 }
